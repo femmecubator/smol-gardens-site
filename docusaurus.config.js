@@ -95,7 +95,7 @@ const config = {
       ({
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
-          // TODO 👇 might want to uncomment to turn back on if we want to enable user to edit page
+          // TODO 👇 might want to uncomment to turn back on if we want user to edit page
           // editUrl: 'https://github.com/femmecubator/open-sprints/tree/main/',
           breadcrumbs: false,
           // Splits topic files into tabs at each `# Heading`.
@@ -113,7 +113,7 @@ const config = {
           ],
         },
         // The seed blog was Docusaurus tutorial content (2019/2021 sample
-        // posts). Removed with the rest of the open-sprints seed; re-enable
+        // posts. Removed with the rest of the open-sprints seed; re-enable
         // when Smol Gardens has real posts to publish.
         blog: false,
         theme: {
@@ -148,7 +148,7 @@ const config = {
           { href: 'https://seedscore.netlify.app', label: 'Try Seedscore', position: 'right' },
           { to: '/topics', label: 'Topics', position: 'right' },
           {
-            to: '/docs/topics/community-ownership',
+            href: 'https://forms.gle/m1p3gsKErSGA7jV7A',
             label: 'Contact us',
             position: 'right',
             className: 'navbar__cta',
