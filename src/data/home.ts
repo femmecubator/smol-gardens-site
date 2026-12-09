@@ -41,7 +41,7 @@ export const cards: HomeCard[] = [
     link: "Join the Working Group >",
     // Copy says "Email us to get involved" but no address exists in the repo
     // yet; point at the topic that describes the working group until one does.
-    href: "https://docs.google.com/forms/d/1so4UCcg7znJr8Y6p6PbC734GFCASsoL1Zlh7krHRkIQ/preview",
+    href: "https://forms.gle/m1p3gsKErSGA7jV7A",
   },
   {
     icon: MessageSquare,
